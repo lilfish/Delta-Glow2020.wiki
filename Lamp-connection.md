@@ -21,8 +21,10 @@ PORT = 4210 # Predefined Port the lamp listens to
 ```
 Whether you try to connect to more than one lamp you can just define more values with the other IP-adresses.
 
-[Script with multiple connections - TO DO]
-
+_[Script with multiple connections / TO DO]_
+```python
+# TO DO
+```
 
 # Sending
 
