@@ -2,7 +2,12 @@
 The Project started in 2019 where a small group of Delta students wanted to create a fun project for the annual GLOW project. In cooperation with Philip Ross (Light Artist from Eindhoven).
 
 # Project
-The core of this project will be controlling the lamps (made by Philip) with an interesting and fun interaction.
+The core of this project will be controlling the lamps (made by Philip) with an interesting and fun interaction. 
+
+This interaction will have a few contstraints:
+- Easy to use
+- Light sketching tool for creating a personal setting
+- Group minigame with same interaction as Light sketching tool
 
 # The Team
 The current team that will be working on the project:
