@@ -4,7 +4,7 @@ On this page you'll learn how the lamp can be controlled using a byte array.  Th
 
 The only built in Python tool we need is "Socket", it basically makes it possible to send data to a specific IP-adress and port.
 
-[MEER INFO over "socket"]
+For more info / Official Python Docs: https://docs.python.org/3/library/socket.html 
 
 ```python
 import socket
@@ -25,6 +25,8 @@ Whether you try to connect to more than one lamp you can just define more values
 
 
 # Sending
+
+_Important: Sending data will have to go through "UDP"_
 
 By using the socket tool we can send data to the pre defined IP and Port, sending data over the socket looks like this:
 
