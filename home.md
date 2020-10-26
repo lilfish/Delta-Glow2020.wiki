@@ -4,6 +4,7 @@ The Project started in 2019 where a small group of Delta students wanted to crea
 # Project
 The core of this project will be controlling the lamps (made by Philip) with an interesting and fun interaction. 
 
+When creating a 
 This interaction will have a few contstraints:
 - Easy to use
 - Light sketching tool for creating a personal setting
@@ -23,3 +24,11 @@ The current team that will be working on the project:
 | Dave Bouman | Development |
 | Mees van Straten | Development |
  
+## Old members
+| Name | Role |
+| :------: | :------: |
+| Nigel Ridderhof | Concept team & Developer |
+| Jorrit Verstappen | Concept team & Developer |
+| Simon Peters | Concept team & Developer |
+| Henne van der Vegt  | Hardware specialist |
+| Thijs van Boesschoten | Hardware specialist |
