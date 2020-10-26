@@ -6,8 +6,9 @@ The core of this project will be controlling the lamps (made by Philip) with an 
 
 # The Team
 The current team that will be working on the project:
+
 | Name | Role |
-| ------ | ------ |
+| :------: | :------: |
 | Davey Hurkmans | Team lead & Developer |
 | Vincent Venhuizen | Secondary lead & Developer |
 | Julia Slaats | Concept team & Developer |
