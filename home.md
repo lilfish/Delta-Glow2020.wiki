@@ -24,7 +24,9 @@ The current team that will be working on the project:
 | Dave Bouman | Development |
 | Mees van Straten | Development |
  
-## Old members
+# Old members
+During the earlier stage of the project we had a different team where only a few members
+
 | Name | Role |
 | :------: | :------: |
 | Nigel Ridderhof | Concept team & Developer |
