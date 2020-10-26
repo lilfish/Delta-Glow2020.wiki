@@ -1,4 +1,4 @@
-On this page you'll learn how the lamp can be controlled using a byte array.  The byte array is send over a UDP socket. You can read more about how to connect with the lamp [here](Lamp connection).
+On this page you'll learn how to connect to the lamp and what is needed to actually send data to it.
 
 # Imports / "Socket" 
 
