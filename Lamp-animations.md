@@ -59,7 +59,7 @@ while (currentstate < 7):
     elif currentstate == 4: #State 5
         sendAnimation(states[4])
 
-    elif currentstate == 5: #State 5
+    elif currentstate == 5: #State Off
         sendAnimation(states[5])
         currentstate = -1    
     
