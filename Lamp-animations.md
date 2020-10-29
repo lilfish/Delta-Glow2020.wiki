@@ -43,8 +43,6 @@ def sendAnimation(message):
 
 
 currentstate = 0
-# prepare bite array
-# for currentstate in range (6):
 while (currentstate < 7):
     if currentstate == 0: #State 1
         sendAnimation(states[0])
@@ -68,18 +66,6 @@ while (currentstate < 7):
     time.sleep(interval) # Sleep for 'X' amount of seconds
     currentstate = currentstate + 1
 
-    # print("UDP target IP: %s" % HOST)
-    # print("UDP target port: %s" % PORT)
-
-    # try:
-    #     sock = socket.socket(socket.AF_INET, # Internet
-    #                         socket.SOCK_DGRAM) # UDP
-    #     # sock.sendto(MESSAGE, (IP, PORT))
-    #     sock.sendto(bytearray(message), (HOST, PORT))
-    # except:
-    #     print("Unexpected error:", sys.exc_info()[0])
-
-    # print("Kaas")
 
 
 ```
