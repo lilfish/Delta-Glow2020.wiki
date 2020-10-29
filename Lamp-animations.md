@@ -25,7 +25,7 @@ states = [stateOne, stateTwo, stateThree, stateFour, stateFive, stateOff]
 
 
 def sendAnimation(message):
-    HOST = '192.168.4.204'  # Standard loopback interface address (localhost)
+    HOST = '192.168.4.204'  # IP of Lamp 4
     PORT = 4210 # Port of the philip's lamp
 
     print("UDP target IP: %s" % HOST)
