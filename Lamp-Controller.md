@@ -1,4 +1,3 @@
-# LampController
 This is the global class, this class contains the lamps. The lamps can be added to the playing field. By doing this it allows us to update tell the class at which coordinate you want a certain color, the class will then figure out which lamp and led it needs to update. This class will also take care of sending the byte arrays to the lamps.
 
 # Lamp
